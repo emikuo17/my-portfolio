@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AO1 Portfolio — Emily | IBM CEP Capstone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reset.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+
+<style>
+  :root {
+    --bg:        #0c0f1a;
+    --surface:   #141827;
+    --card:      #1c2238;
+    --border:    rgba(255,255,255,0.08);
+    --accent:    #4f9cf9;
+    --gold:      #f0c060;
+    --green:     #34d399;
+    --red:       #f87171;
+    --text:      #e8eaf0;
+    --muted:     #8892aa;
+    --serif:     'DM Serif Display', serif;
+    --sans:      'DM Sans', sans-serif;
+    --mono:      'DM Mono', monospace;
+  }
+
+  /* ── Reveal overrides ── */
+  .reveal-viewport { background: var(--bg); }
+  .reveal .slides   { font-family: var(--sans); color: var(--text); }
+  .reveal .slides section { padding: 0; }
+
+  /* ── Slide base ── */
+  .slide {
+    width: 100%; height: 100%;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: flex-start;
+    padding: 60px 72px;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* ── Decorative accent line ── */
+  .slide::before {
+    content: '';
+    position: absolute; top: 0; left: 0;
+    width: 4px; height: 100%;
+    background: linear-gradient(180deg, var(--accent) 0%, transparent 100%);
+    opacity: 0.5;
+  }
+
+  /* ── Labels / chips ── */
+  .label {
+    font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.14em;
+    color: var(--accent); text-transform: uppercase;
+    margin-bottom: 14px; display: block;
+  }
+  .label.gold  { color: var(--gold); }
+  .label.green { color: var(--green); }
+
+  /* ── Headings ── */
+  h1 {
+    font-family: var(--serif); font-size: clamp(2.4rem, 5vw, 3.6rem);
+    line-height: 1.1; font-weight: 400; color: var(--text);
+    margin: 0 0 18px 0;
+  }
+  h2 {
+    font-family: var(--serif); font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    line-height: 1.15; font-weight: 400; color: var(--text);
+    margin: 0 0 28px 0;
+  }
+  h3 {
+    font-family: var(--sans); font-size: 1.05rem; font-weight: 600;
+    color: var(--accent); margin: 0 0 10px 0; letter-spacing: 0.01em;
+  }
+  .italic { font-style: italic; color: var(--muted); }
+
+  p, li {
+    font-size: clamp(0.88rem, 1.6vw, 1.05rem);
+    line-height: 1.7; color: var(--muted); margin: 0 0 8px 0;
+  }
+  li { margin-bottom: 6px; }
+  strong { color: var(--text); font-weight: 600; }
+
+  /* ── Stat blocks ── */
+  .stat-row {
+    display: flex; gap: 20px; flex-wrap: wrap; margin-top: 8px;
+  }
+  .stat {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 22px 28px;
+    flex: 1; min-width: 140px;
+  }
+  .stat-num {
+    font-family: var(--serif); font-size: 2.8rem;
+    color: var(--accent); line-height: 1; display: block;
+    margin-bottom: 4px;
+  }
+  .stat-num.gold  { color: var(--gold); }
+  .stat-num.green { color: var(--green); }
+  .stat-label {
+    font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.12em;
+    color: var(--muted); text-transform: uppercase;
+  }
+
+  /* ── Cards ── */
+  .card-grid {
+    display: grid; gap: 16px; width: 100%;
+  }
+  .card-grid.cols-2 { grid-template-columns: 1fr 1fr; }
+  .card-grid.cols-3 { grid-template-columns: 1fr 1fr 1fr; }
+
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 22px 24px;
+  }
+  .card p { margin-top: 6px; }
+
+  /* ── Finding tag ── */
+  .finding {
+    display: inline-block;
+    background: rgba(79,156,249,0.12); border: 1px solid rgba(79,156,249,0.3);
+    border-radius: 6px; padding: 2px 10px;
+    font-family: var(--mono); font-size: 0.72rem; color: var(--accent);
+    margin-bottom: 10px;
+  }
+
+  /* ── Accuracy bar visual ── */
+  .bar-group { width: 100%; margin-top: 4px; }
+  .bar-row {
+    display: flex; align-items: center; gap: 14px; margin-bottom: 12px;
+  }
+  .bar-name {
+    font-family: var(--mono); font-size: 0.72rem; color: var(--muted);
+    width: 190px; flex-shrink: 0;
+  }
+  .bar-track {
+    flex: 1; height: 10px; background: rgba(255,255,255,0.06);
+    border-radius: 99px; overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%; border-radius: 99px;
+    background: var(--accent);
+    transition: width 0.8s ease;
+  }
+  .bar-fill.gold  { background: var(--gold); }
+  .bar-fill.green { background: var(--green); }
+  .bar-fill.dim   { background: var(--muted); opacity: 0.5; }
+  .bar-val {
+    font-family: var(--mono); font-size: 0.78rem; color: var(--text);
+    width: 44px; text-align: right; flex-shrink: 0;
+  }
+
+  /* ── Two-column layout ── */
+  .two-col {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 40px; width: 100%;
+  }
+  .two-col.wide { grid-template-columns: 1.2fr 1fr; }
+
+  /* ── Table ── */
+  table {
+    width: 100%; border-collapse: collapse; font-size: 0.88rem;
+  }
+  thead tr { border-bottom: 1px solid var(--border); }
+  th {
+    font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em;
+    color: var(--muted); text-transform: uppercase;
+    padding: 8px 12px; text-align: left; font-weight: 400;
+  }
+  td {
+    padding: 10px 12px; color: var(--text); font-size: 0.85rem;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+  .sig { color: var(--green); font-family: var(--mono); font-size: 0.78rem; }
+  .ns  { color: var(--muted); font-family: var(--mono); font-size: 0.78rem; }
+  .pos { color: var(--accent); font-weight: 600; }
+  .neg { color: var(--red); }
+
+  /* ── Background grid ornament ── */
+  .bg-grid {
+    position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 48px 48px;
+    z-index: 0;
+  }
+  .slide > *:not(.bg-grid) { position: relative; z-index: 1; }
+
+  /* ── Pill ── */
+  .pill {
+    display: inline-block;
+    border-radius: 99px; padding: 3px 12px;
+    font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.06em;
+    margin-right: 6px; margin-bottom: 6px;
+  }
+  .pill.blue  { background: rgba(79,156,249,0.15); color: var(--accent); border: 1px solid rgba(79,156,249,0.3); }
+  .pill.green { background: rgba(52,211,153,0.12); color: var(--green);  border: 1px solid rgba(52,211,153,0.3); }
+  .pill.gold  { background: rgba(240,192,96,0.12); color: var(--gold);   border: 1px solid rgba(240,192,96,0.3); }
+
+  /* ── Divider ── */
+  hr.rule {
+    border: none; border-top: 1px solid var(--border);
+    margin: 20px 0; width: 100%;
+  }
+
+  /* ── Cover ornament ── */
+  .cover-ornament {
+    position: absolute; right: 60px; top: 50%;
+    transform: translateY(-50%);
+    width: 280px; height: 280px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 40% 40%,
+      rgba(79,156,249,0.18) 0%,
+      rgba(79,156,249,0.04) 50%,
+      transparent 70%);
+    border: 1px solid rgba(79,156,249,0.15);
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 8px;
+  }
+  .cover-ornament span {
+    font-family: var(--mono); font-size: 0.7rem;
+    color: var(--accent); opacity: 0.7; letter-spacing: 0.1em;
+  }
+  .cover-ornament .big {
+    font-family: var(--serif); font-size: 2.8rem; color: var(--accent);
+    opacity: 0.9; line-height: 1; display: block;
+  }
+
+  /* reveal.js fragment tweaks */
+  .reveal .fragment { opacity: 0.2; }
+  .reveal .fragment.visible { opacity: 1; }
+
+  /* progress bar color */
+  .reveal .progress { color: var(--accent); }
+  .reveal .controls { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+
+<!-- ═══════════════════════════════════ 1. COVER ═══════════════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label">IBM 6800 · CEP Capstone · AO1</span>
+  <h1>Does Better Product Data<br><em class="italic">Make AI Smarter?</em></h1>
+  <p style="max-width:520px; font-size:1.05rem; color:var(--muted); margin-bottom:28px;">
+    Evaluating whether reasoning-driven prompt refinement improves LLM recommendation accuracy
+    for ODI — a bicycle grip manufacturer.
+  </p>
+  <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:32px;">
+    <span class="pill blue">GPT-4.1</span>
+    <span class="pill blue">Gemini 2.5 Flash</span>
+    <span class="pill green">RAG Retrieval</span>
+    <span class="pill gold">STAMP Framework</span>
+    <span class="pill green">Mixed-Effects Logistic</span>
+  </div>
+  <p style="font-family:var(--mono); font-size:0.72rem; color:var(--muted); letter-spacing:0.08em;">
+    Emily &nbsp;·&nbsp; Cal Poly Pomona MSDM &nbsp;·&nbsp; Member 1 / AO1 &nbsp;·&nbsp; 2025
+  </p>
+  <div class="cover-ornament">
+    <span class="big">AO1</span>
+    <span>150 OBS</span>
+    <span>25 QUESTIONS</span>
+    <span>3 CONDITIONS</span>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 2. PROBLEM ════════════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label">The Problem</span>
+  <h2>ODI has 13 grips.<br>Customers have complex needs.</h2>
+  <div class="two-col" style="margin-top: 4px;">
+    <div>
+      <p>ODI is a bicycle grip manufacturer with a catalog of <strong>13 lock-on grip models</strong> spanning racing, trail, ergonomic, and casual riding categories.</p>
+      <p style="margin-top:14px;">Customers ask nuanced, real-world questions:</p>
+      <div class="card" style="margin-top:14px; border-left: 3px solid var(--accent);">
+        <p style="color:var(--text); font-style:italic; font-size:0.9rem;">"My daughter is a 14-year-old downhill racer competing internationally. She needs excellent traction, control, and loves the color purple."</p>
+      </div>
+      <div class="card" style="margin-top:12px; border-left: 3px solid var(--gold);">
+        <p style="color:var(--text); font-style:italic; font-size:0.9rem;">"Any suggestions for winter wet weather grip? Heading to Whistler in a few weeks, planning for rain."</p>
+      </div>
+    </div>
+    <div>
+      <h3>Research Question</h3>
+      <p>Does enriching product data through <strong>reasoning-driven prompt refinement</strong> improve LLM recommendation accuracy on both structured and ambiguous customer questions?</p>
+      <hr class="rule" style="margin: 18px 0;">
+      <h3>Three Retrieval Conditions</h3>
+      <div class="card" style="margin-bottom:10px;">
+        <p><strong>P0</strong> &nbsp;No Data Access Baseline — LLM answers from memory only</p>
+      </div>
+      <div class="card" style="margin-bottom:10px;">
+        <p><strong>P1</strong> &nbsp;Structured RAG — ODI's product CSV injected at retrieval time</p>
+      </div>
+      <div class="card">
+        <p><strong>P2</strong> &nbsp;Tag-Enhanced RAG — STAMP-derived tags appended to product CSV</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 3. STUDY DESIGN ══════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label">Study Design</span>
+  <h2>150 Observations.<br>Two LLMs. One Judge.</h2>
+  <div class="card-grid cols-3" style="margin-bottom:20px;">
+    <div class="card">
+      <h3>Dataset</h3>
+      <p><strong>25 gold-standard questions</strong><br>10 ODI-provided (structured)<br>15 Reddit-sourced (ambiguous)</p>
+    </div>
+    <div class="card">
+      <h3>LLM Backends</h3>
+      <p><strong>GPT-4.1</strong> via OpenRouter<br><strong>Gemini 2.5 Flash</strong> via OpenRouter<br>Claude Sonnet as <em>judge only</em></p>
+    </div>
+    <div class="card">
+      <h3>Scoring</h3>
+      <p><strong>Exact-match</strong> against gold standard answers<br>Evaluated in R with <span style="font-family:var(--mono); font-size:0.85em; color:var(--accent);">glmer</span> logistic mixed-effects model</p>
+    </div>
+  </div>
+  <div class="two-col wide">
+    <div>
+      <h3>STAMP Framework (Adapted)</h3>
+      <p>P1 disagreements between GPT and Gemini were reviewed by Claude Sonnet as judge. Those failure patterns were converted into <strong>IF-THEN prompt rules</strong>, which generated the tags used in P2.</p>
+      <p style="margin-top:10px;"><strong>Key constraint:</strong> Tags were built <em>exclusively</em> from ODI P1 wrong answers — Reddit data was excluded from tag construction to avoid noise and keep the robustness test clean.</p>
+    </div>
+    <div>
+      <h3>Mixed-Effects Logistic Model</h3>
+      <p>Random intercept on <strong>Question ID</strong> to account for varying question difficulty across the 25 items.</p>
+      <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+        <span class="pill blue">M1: condition + llm</span>
+        <span class="pill blue">M2: + source</span>
+        <span class="pill blue">M3: condition × llm</span>
+        <span class="pill gold">glht direct P1 vs P2 test</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 4. MAIN RESULT ═══════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label green">Key Finding #1 — Retrieval Condition</span>
+  <h2>Product Data Drove a<br><span style="color:var(--green);">50-Point Accuracy Jump.</span></h2>
+  <div class="two-col wide" style="margin-top:8px;">
+    <div>
+      <div class="bar-group">
+        <div class="bar-row">
+          <span class="bar-name">No Data Access Baseline</span>
+          <div class="bar-track"><div class="bar-fill dim" style="width:8%"></div></div>
+          <span class="bar-val">8%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-name">Structured RAG Retrieval</span>
+          <div class="bar-track"><div class="bar-fill" style="width:58%"></div></div>
+          <span class="bar-val">58%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-name">Tag-Enhanced RAG Retrieval</span>
+          <div class="bar-track"><div class="bar-fill green" style="width:62%"></div></div>
+          <span class="bar-val">62%</span>
+        </div>
+      </div>
+      <hr class="rule">
+      <p style="font-size:0.82rem;">Pooled across both LLMs · n = 50 per condition</p>
+    </div>
+    <div>
+      <div class="stat-row" style="flex-direction:column; gap:14px;">
+        <div class="stat">
+          <span class="stat-num">+50 pp</span>
+          <span class="stat-label">Baseline → Structured RAG &nbsp; p &lt; 0.001 ***</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" style="color:var(--muted); font-size:2rem;">+4 pp</span>
+          <span class="stat-label">Structured → Tag-Enhanced &nbsp; p = 0.543 (n.s.)</span>
+        </div>
+      </div>
+      <p style="margin-top:16px; font-size:0.88rem;"><strong>Interpretation:</strong> Simply giving the LLM ODI's product list caused almost all of the accuracy gain. Tags added a modest, statistically non-significant improvement at the overall level.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 5. ODI vs REDDIT ═════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label gold">Key Finding #2 — Question Source</span>
+  <h2>Tags Boosted ODI Accuracy<br><span style="color:var(--gold);">to 90%.</span> Reddit Dropped.</h2>
+  <div class="two-col" style="margin-top:8px; gap:32px;">
+    <div>
+      <p style="margin-bottom:14px; font-size:0.85rem; font-family:var(--mono); color:var(--accent); letter-spacing:0.06em;">ODI-PROVIDED QUESTIONS</p>
+      <div class="bar-group">
+        <div class="bar-row">
+          <span class="bar-name">No Data Baseline</span>
+          <div class="bar-track"><div class="bar-fill dim" style="width:10%"></div></div>
+          <span class="bar-val">10%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-name">Structured RAG</span>
+          <div class="bar-track"><div class="bar-fill" style="width:70%"></div></div>
+          <span class="bar-val">70%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-name">Tag-Enhanced RAG</span>
+          <div class="bar-track"><div class="bar-fill gold" style="width:90%"></div></div>
+          <span class="bar-val">90%</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <p style="margin-bottom:14px; font-size:0.85rem; font-family:var(--mono); color:var(--muted); letter-spacing:0.06em;">REDDIT / EXTERNAL QUESTIONS</p>
+      <div class="bar-group">
+        <div class="bar-row">
+          <span class="bar-name">No Data Baseline</span>
+          <div class="bar-track"><div class="bar-fill dim" style="width:6.7%"></div></div>
+          <span class="bar-val">6.7%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-name">Structured RAG</span>
+          <div class="bar-track"><div class="bar-fill" style="width:50%"></div></div>
+          <span class="bar-val">50%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-name">Tag-Enhanced RAG</span>
+          <div class="bar-track"><div class="bar-fill" style="width:43.3%; background:var(--red);"></div></div>
+          <span class="bar-val" style="color:var(--red);">43.3%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr class="rule" style="margin:20px 0;">
+  <p><strong>Why the Reddit drop?</strong> STAMP rules were trained on ODI-phrased questions. When applied to looser, real-customer Reddit language, the rules may have over-constrained the LLM toward ODI-style answers — a form of <strong>prompt overfitting</strong>.</p>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 6. LLM FINDING ══════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label">Key Finding #3 — LLM Backend</span>
+  <h2>The LLM Didn't Matter.<br><span style="color:var(--accent);">The Data Did.</span></h2>
+  <div class="two-col" style="margin-top:8px; gap:40px;">
+    <div>
+      <p style="margin-bottom:14px; font-size:0.85rem; font-family:var(--mono); color:var(--accent); letter-spacing:0.06em;">GEMINI 2.5 FLASH</p>
+      <div class="bar-group">
+        <div class="bar-row"><span class="bar-name">No Data Baseline</span><div class="bar-track"><div class="bar-fill dim" style="width:4%"></div></div><span class="bar-val">4%</span></div>
+        <div class="bar-row"><span class="bar-name">Structured RAG</span><div class="bar-track"><div class="bar-fill" style="width:56%"></div></div><span class="bar-val">56%</span></div>
+        <div class="bar-row"><span class="bar-name">Tag-Enhanced RAG</span><div class="bar-track"><div class="bar-fill green" style="width:64%"></div></div><span class="bar-val">64%</span></div>
+      </div>
+      <p style="margin-top:14px; font-size:0.85rem; font-family:var(--mono); color:var(--muted); letter-spacing:0.06em; margin-bottom:10px;">GPT-4.1</p>
+      <div class="bar-group">
+        <div class="bar-row"><span class="bar-name">No Data Baseline</span><div class="bar-track"><div class="bar-fill dim" style="width:12%"></div></div><span class="bar-val">12%</span></div>
+        <div class="bar-row"><span class="bar-name">Structured RAG</span><div class="bar-track"><div class="bar-fill" style="width:60%"></div></div><span class="bar-val">60%</span></div>
+        <div class="bar-row"><span class="bar-name">Tag-Enhanced RAG</span><div class="bar-track"><div class="bar-fill green" style="width:60%"></div></div><span class="bar-val">60%</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="border-left:3px solid var(--accent); margin-bottom:14px;">
+        <h3 style="color:var(--muted); font-size:0.78rem;">M1 Model Result</h3>
+        <p><strong style="color:var(--accent);">LLM: p = 0.589</strong> — not statistically significant</p>
+        <p>Both models follow the same pattern across all three retrieval conditions.</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--green);">
+        <h3 style="color:var(--green); font-size:0.78rem;">Production Recommendation</h3>
+        <p>Gemini 2.5 Flash delivers statistically comparable accuracy to GPT-4.1 at approximately <strong>4–5× lower cost per query</strong> — the cost-adjusted efficiency winner for ODI's deployment.</p>
+      </div>
+      <p style="margin-top:14px; font-size:0.88rem;">The interaction model (M3) confirmed no significant Retrieval × LLM interaction — the pattern holds regardless of which backend is used.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 7. MODEL TABLE ═══════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label">Statistical Models — Summary</span>
+  <h2>Three Models. One Consistent Story.</h2>
+  <table style="margin-top:10px;">
+    <thead>
+      <tr>
+        <th>Model</th>
+        <th>Predictors</th>
+        <th>Retrieval Condition</th>
+        <th>LLM Backend</th>
+        <th>Question Source</th>
+        <th>AIC</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>M1</strong></td>
+        <td>Condition + LLM</td>
+        <td class="sig">p &lt; 0.001 ***</td>
+        <td class="ns">p = 0.589</td>
+        <td class="ns">—</td>
+        <td>135.2</td>
+      </tr>
+      <tr>
+        <td><strong>M2</strong></td>
+        <td>Condition + LLM + Source</td>
+        <td class="sig">p &lt; 0.001 ***</td>
+        <td class="ns">p = 0.589</td>
+        <td class="ns">p = 0.055 ·</td>
+        <td>133.4</td>
+      </tr>
+      <tr>
+        <td><strong>M3</strong></td>
+        <td>Condition × LLM (interaction)</td>
+        <td class="sig">p &lt; 0.001 ***</td>
+        <td class="ns">p = 0.263</td>
+        <td class="ns">—</td>
+        <td>137.7</td>
+      </tr>
+      <tr>
+        <td><strong>glht</strong></td>
+        <td>Direct P1 vs P2 test</td>
+        <td colspan="3" style="color:var(--muted);">P1 – P2 = 0 &nbsp;→&nbsp; <span class="ns">p = 0.543 (n.s.)</span></td>
+        <td>—</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr class="rule" style="margin:20px 0;">
+  <div class="card-grid cols-3" style="margin-top:4px;">
+    <div class="card">
+      <h3>Random Effects</h3>
+      <p>Question ID random intercept (variance ≈ 7.8) captures how some questions are inherently harder — preventing spurious fixed-effect inflation.</p>
+    </div>
+    <div class="card">
+      <h3>M2 Source Coefficient</h3>
+      <p>Reddit source estimated at –2.39 log-odds vs. ODI (p = 0.055), trending but not significant — consistent with the descriptive 23 pp gap.</p>
+    </div>
+    <div class="card">
+      <h3>Primary Model</h3>
+      <p>M1 is the primary model (lowest complexity, clear fixed effects). M2 and M3 serve as robustness checks confirming the main finding.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 8. DIAGNOSTICS ═══════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label" style="color:var(--red);">Diagnostic Analysis — Persistent Failures</span>
+  <h2>Seven Questions Failed<br>All Six Runs.</h2>
+  <div class="two-col wide" style="margin-top:8px;">
+    <div>
+      <p>One ODI question and six Reddit questions achieved <strong>0% accuracy</strong> across all retrieval conditions and both LLMs. Root cause analysis traced failures to <strong>missing keywords in product descriptions</strong>, not gold standard or prompt errors.</p>
+      <hr class="rule" style="margin:16px 0;">
+      <h3>Examples of Missing Keywords</h3>
+      <div class="card" style="margin-bottom:10px;">
+        <span class="finding">Q8 — Vans V2.1</span>
+        <p>"gum rubber" not present in product CSV → LLM could not match "gumwall tires"</p>
+      </div>
+      <div class="card" style="margin-bottom:10px;">
+        <span class="finding">Q6 — CF V2.1</span>
+        <p>"race/slalom" not in descriptions → slalom-specific question unresolvable</p>
+      </div>
+      <div class="card">
+        <span class="finding">Q16 — Rogue V2.1</span>
+        <p>"rugged/durable" absent → "comfortable but rugged" query fails</p>
+      </div>
+    </div>
+    <div>
+      <div class="stat-row" style="flex-direction:column; gap:14px; margin-bottom:18px;">
+        <div class="stat">
+          <span class="stat-num" style="color:var(--red);">7</span>
+          <span class="stat-label">Questions with 0 correct across all 6 runs</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">1 ODI · 6 Reddit</span>
+          <span class="stat-label">Source breakdown of persistent failures</span>
+        </div>
+      </div>
+      <div class="card" style="border-left:3px solid var(--gold);">
+        <h3 style="color:var(--gold);">Methodological Note</h3>
+        <p>P0 accuracy is <em>artificially deflated</em> by exact-match scoring on verbose product names — documented as a methodological observation, not a model error.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 9. LIMITATIONS ══════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label">Limitations & Scope</span>
+  <h2>What the Data Can —<br>and Cannot — Tell Us.</h2>
+  <div class="card-grid cols-2" style="margin-top:8px; gap:16px;">
+    <div class="card" style="border-left:3px solid var(--red);">
+      <h3 style="color:var(--red);">STAMP Overfitting Risk</h3>
+      <p>Tags derived from ODI-style P1 failures may be too narrow for the range of language real customers use. The Reddit accuracy drop at P2 is the empirical signal of this risk.</p>
+    </div>
+    <div class="card" style="border-left:3px solid var(--red);">
+      <h3 style="color:var(--red);">Small Sample</h3>
+      <p>25 questions (10 ODI + 15 Reddit) limits statistical power for subgroup analyses. Effect sizes are directionally reliable; precise estimates require a larger test set.</p>
+    </div>
+    <div class="card" style="border-left:3px solid var(--gold);">
+      <h3 style="color:var(--gold);">Exact-Match Scoring</h3>
+      <p>Exact match against gold standard is conservative — a recommendation of "Elite Pro" when "Elite Pro Lock-On Grips" is correct would score as wrong at P0.</p>
+    </div>
+    <div class="card" style="border-left:3px solid var(--gold);">
+      <h3 style="color:var(--gold);">Simulated Customer Language</h3>
+      <p>Real customers may ask even more complex, contextual, or multi-turn questions than the Reddit set captures. Performance in production may differ.</p>
+    </div>
+  </div>
+  <hr class="rule" style="margin:20px 0;">
+  <p><strong>Strength:</strong> Human review of judge output before P2 finalization is a methodological improvement over the original STAMP paper — it reduces automated-judge hallucination risk and is explicitly documented.</p>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 10. FUTURE WORK ══════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label green">Future Work</span>
+  <h2>Where to Go from Here.</h2>
+  <div class="card-grid cols-3" style="margin-top:12px;">
+    <div class="card">
+      <h3>Expand STAMP Training</h3>
+      <p>Obtain real customer chat data from ODI to grow the training question pool beyond the 10 internal questions — reducing overfitting to one phrasing style.</p>
+    </div>
+    <div class="card">
+      <h3>Query Rewriting</h3>
+      <p>Implement query rewriting before RAG retrieval to normalize ambiguous customer language before it hits the product CSV — improves embedding match quality.</p>
+    </div>
+    <div class="card">
+      <h3>Synonyms & Aliases Layer</h3>
+      <p>Build a separate synonyms layer (e.g., "gum rubber" → Vans, "race" → CF V2.1) kept independent of the product CSV for cleaner maintenance.</p>
+    </div>
+    <div class="card">
+      <h3>Clarifying Questions Rule</h3>
+      <p>Add an IF-THEN rule that triggers a clarifying question prompt when the customer query is too ambiguous to match a product with confidence.</p>
+    </div>
+    <div class="card">
+      <h3>Larger Test Set</h3>
+      <p>Increase to 50+ gold-standard questions, with balanced representation of riding styles, hand size, budget, and weather conditions to stress-test P2 further.</p>
+    </div>
+    <div class="card">
+      <h3>Production Deployment</h3>
+      <p>Deploy on Streamlit Cloud with Gemini 2.5 Flash (cost-adjusted winner) and log live customer queries for continuous STAMP rule refinement.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════ 11. SUMMARY ══════════════════════════════ -->
+<section>
+<div class="slide">
+  <div class="bg-grid"></div>
+  <span class="label green">Summary</span>
+  <h2>Three Findings.<br>One Clear Recommendation.</h2>
+  <div class="two-col wide" style="margin-top:8px;">
+    <div>
+      <div class="card" style="border-left:3px solid var(--green); margin-bottom:14px;">
+        <span class="finding" style="background:rgba(52,211,153,0.1); border-color:rgba(52,211,153,0.3); color:var(--green);">Finding 1</span>
+        <p><strong>Product data, not LLM choice, is the accuracy lever.</strong> Structured RAG retrieval produced a statistically significant 50 pp jump (p &lt; 0.001). Tags added a non-significant 4 pp on top.</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--gold); margin-bottom:14px;">
+        <span class="finding" style="background:rgba(240,192,96,0.1); border-color:rgba(240,192,96,0.3); color:var(--gold);">Finding 2</span>
+        <p><strong>Targeted tags work on in-distribution questions.</strong> ODI accuracy jumped from 70% to 90% with tags — but Reddit accuracy fell, signaling overfitting to ODI phrasing.</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--accent);">
+        <span class="finding">Finding 3</span>
+        <p><strong>Gemini 2.5 Flash is the production choice.</strong> Statistically identical accuracy to GPT-4.1 at ~4–5× lower cost per query.</p>
+      </div>
+    </div>
+    <div>
+      <div class="stat-row" style="flex-direction:column; gap:14px;">
+        <div class="stat">
+          <span class="stat-num green">90%</span>
+          <span class="stat-label">ODI question accuracy at Tag-Enhanced RAG</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">150</span>
+          <span class="stat-label">Total observations · 25 questions × 3 conditions × 2 LLMs</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num gold">p&lt;.001</span>
+          <span class="stat-label">Significance of retrieval condition effect</span>
+        </div>
+      </div>
+      <p style="margin-top:18px; font-size:0.85rem;">Invest in the <em>data</em> layer — not the model. Expand tags using real customer language, implement query rewriting, and deploy with Gemini 2.5 Flash.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+</div><!-- .slides -->
+</div><!-- .reveal -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    controls: true,
+    progress: true,
+    center: false,
+    transition: 'fade',
+    transitionSpeed: 'default',
+    backgroundTransition: 'fade',
+    width: 1200,
+    height: 700,
+    margin: 0,
+    minScale: 0.4,
+    maxScale: 1.6,
+  });
+</script>
+</body>
+</html>

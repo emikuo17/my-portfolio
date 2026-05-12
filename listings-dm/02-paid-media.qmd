@@ -1,0 +1,34 @@
+---
+title: "Paid Media Campaign Management — Trauma Resource Institute"
+image: "../images/tripic.png"
+categories: [Google Ads, Meta Ads, HubSpot, GA4]
+index: 3
+---
+
+#### **Overview**
+Developed and managed digital advertising campaigns to increase visibility and 
+enrollment for TRI's trauma-informed care trainings across Google, Facebook, 
+and LinkedIn.
+
+::: {.columns}
+::: {.column width="50%"}
+#### **Key Contributions**
+- Managed campaigns in Google Ads and Meta Ads Manager (Facebook & LinkedIn)
+- Guided clients on LinkedIn and Facebook Ads to maximize reach and ROI
+- Analyzed campaign performance in GA4 and HubSpot dashboards
+- Optimized content and social posts using Canva and HubSpot
+:::
+::: {.column width="50%"}
+#### **Tools Used**
+- Google Ads
+- Meta Ads Manager
+- GA4 & HubSpot
+- Canva
+:::
+:::
+
+## Full Presentation
+
+<iframe src="../data/ibm6010-final.pdf" width="100%" height="600px" style="border:none; border-radius: 12px;"></iframe>
+
+[📄 Open Full Presentation](../data/ibm6010-final.pdf){target="_blank"}

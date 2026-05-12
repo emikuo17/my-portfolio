@@ -1,0 +1,11 @@
+---
+title: "Digital Marketing"
+listing:
+  contents: listings-dm
+  type: grid
+  categories: true
+  sort:
+    - "index desc"
+---
+
+Selected projects across SEO, paid media, social media, and brand strategy.

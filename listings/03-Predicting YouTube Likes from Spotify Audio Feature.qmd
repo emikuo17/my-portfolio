@@ -1,0 +1,44 @@
+---
+title: "Predicting YouTube Likes from Spotify Audio Features"
+image: "https://placehold.co/600x400?text=Spotify+YouTube"
+categories: [Predictive Modeling, Random Forest, tidymodels, R]
+index: 3
+---
+
+#### **Overview**
+Used the Spotify-YouTube dataset to predict YouTube Likes from audio features 
+(Loudness, Danceability) and metadata (Licensed). Compared linear regression, 
+decision tree, and random forest using tidymodels with an 80/20 train/test split.
+
+**Key Finding:** Random forest performed best (R² = 0.172, RMSE = 1,582,966). 
+Loudness ranked as the top predictor by permutation importance.
+
+::: {.columns}
+::: {.column width="50%"}
+#### **Learning Outcomes**
+- Built and compared 3 ML models in tidymodels
+- Evaluated with RMSE, MAE, R²
+- Interpreted feature importance from random forest
+:::
+::: {.column width="50%"}
+#### **Key Skills**
+- R (tidymodels, vip, rpart.plot)
+- Linear regression, decision tree, random forest
+- Feature importance analysis
+:::
+:::
+
+#### **Model Used**
+```r
+# Random Forest — Best Performing Model
+ModelSpecRF = rand_forest(trees = 500, mtry = 3, min_n = 5) |>
+  set_engine("ranger", importance = "permutation") |>
+  set_mode("regression")
+
+WorkflowRF = workflow() |>
+  add_recipe(RecipeLikes) |>
+  add_model(ModelSpecRF) |>
+  fit(data = DataTrain)
+```
+
+[📄 View Full R Code](../data/IBM_6500_Final_Project_SUM_ver.R){target="_blank"}

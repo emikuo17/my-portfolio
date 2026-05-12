@@ -1,27 +1,36 @@
 ---
-title: "Hi, I'm [Your Name Here]"
+title: ""
 ---
 
-
-::: {.columns}
+::: hero-section
+::::: columns
 ::: {.column width="30%"}
-![](https://placehold.co/530x530?text=images/headshot.jpg){width=100% style="border-radius: 50%;"}
+![](images/clipboard-3432241261.jpeg){width="100%" style="border-radius: 50%; border: 4px solid rgba(255,255,255,0.6); box-shadow: 0 8px 32px rgba(108,126,225,0.3);"}
 :::
-::: {.column width="70%" style="padding-left: 3rem;"}
-I'm a [your profession or area of focus]. I specialize in transforming complex information into clear, engaging, and actionable insights.
+::: {.column width="70%" style="padding-left: 2.5rem;"}
+## Hi, I'm Emily Kuo 👋
+
+MS in Digital Marketing @ Cal Poly Pomona &nbsp;·&nbsp; Tustin, CA
+
+I turn marketing data into decisions — from AI-powered chatbots to paid media campaigns and SEO audits.
+
+<span class="tag-pill">Digital Marketing</span>
+<span class="tag-pill">Marketing Analytics</span>
+<span class="tag-pill">R & Quarto</span>
 :::
+:::::
 :::
 
-## About Me
+## About Me {.unnumbered}
 
-I hold a <span class="highlight">[Your Degree or Current Program]</span> from [Your Institution].
+- 🎓 MS in Digital Marketing, Cal Poly Pomona (GPA 3.92) · BA in Business Administration, Cal State Fullerton
+- 🌏 Originally from Kaohsiung, Taiwan — moved to the U.S. in 2017, bilingual in English & Mandarin
+- 📊 Work at the intersection of marketing strategy and analytics — RAG chatbots, predictive modeling, SEO, paid media
+- 🚀 Co-support ShipWithBTR, a US-to-Taiwan logistics business, building internal web apps to automate operations
+- ⛷️ Outside of work: snowboarding, restaurant hopping, and traveling
 
+## Let's Connect {.unnumbered}
 
-
-## Let's Connect
-
-You can [email me](mailto:you@example.com) or connect on [LinkedIn](https://www.linkedin.com/in/your-profile).
-
----
-
-*Welcome to my portfolio.*
+::: connect-box
+📧 [emikuo17@gmail.com](mailto:emikuo17@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/kaihsinkuo) &nbsp;|&nbsp; 📸 [Instagram](https://www.instagram.com/shipwithbtr){target="_blank"}
+:::

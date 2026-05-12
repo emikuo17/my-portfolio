@@ -1,0 +1,36 @@
+---
+title: "SEO Audit — Trauma Resource Institute"
+image: "../images/tripic.png"
+categories: [SEO, SEMrush, Screaming Frog, GA4]
+index: 4
+---
+
+#### **Overview**
+
+Conducted a comprehensive SEO audit for the Trauma Resource Institute using SEMrush and Screaming Frog, identifying 659 pages with critical issues (site health score 69% vs. 92% benchmark).
+
+::::: columns
+::: {.column width="50%"}
+#### **Key Contributions**
+
+-   Rewrote 75 duplicate title tags and added 238 missing meta descriptions
+-   Shortened 167 long titles and optimized H1 headings
+-   Recommended keyword strategy expansion beyond brand terms
+-   Integrated FAQs, H2s, and blog content with GA4 tracking
+-   Proposed canonical tags, sticky navigation, and image compression/alt text
+:::
+
+::: {.column width="50%"}
+#### **Tools Used**
+
+-   SEMrush
+-   Screaming Frog
+-   Google Analytics 4
+:::
+:::::
+
+## Full Presentation
+
+<iframe src="../data/ibm6100-final.pdf" width="100%" height="600px" style="border:none; border-radius: 12px;"></iframe>
+
+[📄 Open Full Presentation](../data/ibm6100-final.pdf){target="_blank"}

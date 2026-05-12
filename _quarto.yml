@@ -2,23 +2,21 @@ project:
   type: website
 
 website:
-  title: "YOUR NAME"
+  title: "Emily Kuo"
   navbar:
     left:
       - text: "Home"
         href: index.qmd
+      - text: "Digital Marketing"
+        href: digital-marketing.qmd
       - text: "Marketing Analytics"
         href: marketing-analytics.qmd
-      - text: "Strategic Marketing"
-        href: strategic-marketing.qmd
       - text: "Résumé"
         href: resume.qmd
-
 
 format:
   html:
     theme: [flatly, theme.scss]
     toc: true
-    include-in-header: includes/gtm-head.html      # Injects GTM script into <head>
-    include-before-body: includes/gtm-body.html    # Injects GTM noscript immediately after <body> opens
-
+    include-in-header: includes/gtm-head.html
+    include-before-body: includes/gtm-body.html

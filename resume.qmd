@@ -2,54 +2,73 @@
 title: "Résumé"
 ---
 
-```{r knit-resume, echo=FALSE, message=FALSE}
-rmarkdown::render(
-  "resume/Resume.Rmd",
-  output_format = "pdf_document",
-  output_file   = "Resume.pdf",
-  output_dir    = "resume",
-  quiet         = TRUE
-)
-```
+You can download a PDF version of my résumé [here](resume/Resume.pdf).
 
-You can view a PDF version of my résumé [here](resume/Resume.pdf).
+# Kai-Hsin (Emily) Kuo
 
-# Professional Summary
+Tustin, CA \| (562) 306-8122 \| emikuo17\@gmail.com \| [LinkedIn](https://www.linkedin.com/in/kaihsinkuo)
 
-Results-oriented marketing and analytics professional with a strong foundation in data analysis, digital strategy, and performance reporting. Skilled in leveraging analytics tools and programming languages to uncover insights and support decision-making across cross-functional teams.
-
-# Technical Skills
-
-- **Programming Languages:** R, Python, SQL, etc.  
-- **Web Technologies:** HTML, CSS/SCSS, JavaScript, Quarto, CMS Platforms, Analytics Tools
+------------------------------------------------------------------------
 
 # Education
 
-| Degree                             | Year                          | College / Department                 | Institution         |
-| ---------------------------------- | ----------------------------- | ------------------------------------ | ------------------- |
-| [Your Degree]                     | [Start – Graduation Year]     | [Your College or Department]        | [Your University]   |
-| [Previous Degree or Certification] | [Start – End Year]            | [Your College or Department]        | [Your University]   |
+| Degree | Year | Institution |
+|------------------------|------------------------|------------------------|
+| MS in Digital Marketing, GPA 3.92/4.00 | 2024 – 2026 (Expected) | Cal Poly Pomona |
+| BA in Business Administration, Decision Science | 2017 – 2022 | Cal State Fullerton |
+
+------------------------------------------------------------------------
 
 # Work Experience
 
-### [Job Title], [Company or Organization]  
-*[Start Date – End Date]*
+### Social Media & Operations — ShipWithBTR \| Remote
 
-- [Responsibility or accomplishment #1]  
-- [Responsibility or accomplishment #2]  
-- [Responsibility or accomplishment #3]  
-- [Technical tools, collaboration, or outcomes]  
-- [Any metrics, impacts, or stakeholder involvement]
+*December 2024 – Present*
 
----
+-   Manage Instagram content and customer inquiries for [\@shipwithbtr](https://www.instagram.com/shipwithbtr){target="_blank"}
+-   Handle customer communications via WeChat and Instagram to coordinate shipments
+-   Independently developed internal web apps to automate invoicing, shipment tracking, and operations workflows
+-   Reducing manual overhead and enabling the business to scale without adding headcount
 
-### [Job Title], [Company or Organization]  
-*[Start Date – End Date]*
+### SEO Project Contributor — Trauma Resource Institute *(via Parker Dewey)* \| Remote
 
-- [Responsibility or accomplishment #1]  
-- [Responsibility or accomplishment #2]  
-- [Team leadership, training, or development]  
-- [Projects involving marketing, data, or web technologies]  
-- [Toolset used or strategies implemented]
+*January 2025 – May 2025*
 
----
+-   Conducted comprehensive SEO audit using SEMrush and Screaming Frog; identified 659 pages with critical issues (health score 69% vs. 92% benchmark).
+-   Rewrote 75 duplicate title tags, added 238 missing meta descriptions, shortened 167 long titles, and optimized H1 headings.
+-   Recommended keyword strategy expansion; integrated FAQs, H2s, and blog content with GA4 tracking to enhance organic reach.
+-   Proposed on-page content updates, canonical tags, sticky navigation, optimized CTAs, and image compression/alt text.
+
+### Digital Marketing Project Contributor — Trauma Resource Institute *(via Parker Dewey)* \| Remote
+
+*September 2024 – December 2024*
+
+-   Developed digital marketing strategies and managed campaigns in Google Ads and Meta Ads Manager.
+-   Analyzed campaign performance in GA4 and HubSpot dashboards; provided actionable recommendations to improve ROI.
+-   Optimized content and social posts using Canva and HubSpot aligned with TRI's brand positioning.
+
+### Logistics Operations Specialist — Global Cargo Connection \| Santa Fe Springs, CA
+
+*March 2023 – December 2023*
+
+-   Streamlined import shipment lifecycle across all phases with high efficiency.
+-   Managed ISF filings and collaborated with customs brokers to ensure seamless customs clearance.
+-   Delivered quotations, managed billing, coordinated freight pickups, and performed data entry for optimal service delivery.
+
+### Marketing & Social Media Coordinator — Zhou Gu \| Kaohsiung, Taiwan
+
+*November 2020 – January 2022*
+
+-   Managed social media campaigns and influencer events with 60+ KOLs, boosting brand recognition and engagement.
+
+------------------------------------------------------------------------
+
+# Technical Skills & Certifications
+
+**Tools:** SEO/SEM, Google Analytics 4, SEMrush, Screaming Frog, Google Ads, Meta Ads Manager, HubSpot, Canva, Adobe Photoshop, R, Microsoft Office Suite
+
+**Certifications:** Google Analytics Certified; HubSpot (Digital Advertising, Inbound Marketing, Optimization, Email Marketing)
+
+**Languages:** English (fluent), Mandarin (fluent)
+
+**Leadership:** Vice President, Taiwanese Student Association (CSUF)

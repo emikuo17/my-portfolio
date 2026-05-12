@@ -1,12 +1,18 @@
 [
   {
+    "listing": "/digital-marketing.html",
+    "items": [
+      "/listings-dm/01-seo-audit.html",
+      "/listings-dm/02-paid-media.html",
+      "/listings-dm/03-boiling-point.html"
+    ]
+  },
+  {
     "listing": "/marketing-analytics.html",
     "items": [
-      "/listings/05-social-media-engagement.html",
-      "/listings/04-funnel-attribution-model.html",
-      "/listings/03-customer-segmentation-clustering.html",
-      "/listings/02-seo-benchmarking-analysis.html",
-      "/listings/01-campaign-insights-dashboard.html"
+      "/listings/01-RAG Chatbot Accuracy Evaluation — ODI Grips.html",
+      "/listings/02-Limited-Time Offers & Impulse Buying in Food Apps.html",
+      "/listings/03-Predicting YouTube Likes from Spotify Audio Feature.html"
     ]
   }
 ]

@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.26">
+<meta name="generator" content="quarto-1.8.27">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Campaign Insights Dashboard – YOUR NAME</title>
+<title>RAG Chatbot Accuracy Evaluation — ODI Grips – Emily Kuo</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -19,6 +19,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -37,10 +72,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3d99405c40922e5db26c9fd69fe90b2c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dae79adb1aaf20b13b885878fb167987.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -87,7 +122,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">YOUR NAME</span>
+    <span class="navbar-title">Emily Kuo</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -101,12 +136,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../marketing-analytics.html"> 
-<span class="menu-text">Marketing Analytics</span></a>
+    <a class="nav-link" href="../digital-marketing.html"> 
+<span class="menu-text">Digital Marketing</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../strategic-marketing.html"> 
-<span class="menu-text">Strategic Marketing</span></a>
+    <a class="nav-link" href="../marketing-analytics.html"> 
+<span class="menu-text">Marketing Analytics</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../resume.html"> 
@@ -123,8 +158,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#presentation" id="toc-presentation" class="nav-link active" data-scroll-target="#presentation">Presentation</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -134,13 +175,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Campaign Insights Dashboard</h1>
+<h1 class="title">RAG Chatbot Accuracy Evaluation — ODI Grips</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">Dashboarding</div>
-    <div class="quarto-category">Marketing Analytics</div>
-    <div class="quarto-category">Data Visualization</div>
-    <div class="quarto-category">Performance Metrics</div>
-    <div class="quarto-category">Customer Insights</div>
+    <div class="quarto-category">RAG</div>
+    <div class="quarto-category">LLM Evaluation</div>
+    <div class="quarto-category">Mixed-Effects Models</div>
+    <div class="quarto-category">R</div>
+    <div class="quarto-category">Capstone</div>
   </div>
   </div>
 
@@ -160,43 +201,46 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <section id="overview" class="level4">
 <h4 class="anchored" data-anchor-id="overview"><strong>Overview</strong></h4>
-<p>This project involved building a dashboard to track and visualize marketing campaign performance. Metrics like click-through rate, conversion rate, and ROI were tracked across channels using R and Tableau.</p>
+<p>Capstone project (CEP) building and evaluating an AI-powered product recommendation chatbot for ODI Grips using a RAG architecture. Compared three retrieval conditions (Baseline, Structured RAG, Tag-Enhanced RAG) across two LLMs (GPT-4.1 vs Gemini 2.5 Flash) using logistic mixed-effects models in R.</p>
+<p><strong>Key Finding:</strong> Structured RAG drove a 50-point accuracy jump — from 8% (baseline) to 58%. Adding product tags brought it to 62%. LLM choice had no significant effect (p = 0.589); retrieval strategy was what mattered.</p>
 </section>
 <div class="columns">
 <div class="column" style="width:50%;">
 <section id="learning-outcomes" class="level4">
 <h4 class="anchored" data-anchor-id="learning-outcomes"><strong>Learning Outcomes</strong></h4>
 <ul>
-<li>Visualize and monitor key marketing metrics.<br>
-</li>
-<li>Analyze performance trends across multiple campaigns.<br>
-</li>
-<li>Identify high- and low-performing segments.<br>
-</li>
-<li>Communicate insights through interactive visuals.<br>
-</li>
-<li>Develop data-informed recommendations.</li>
+<li>Designed a RAG evaluation pipeline end-to-end</li>
+<li>Scored chatbot accuracy against a gold standard</li>
+<li>Ran logistic mixed-effects models (glmer) in R</li>
+<li>Interpreted interaction effects across LLM × retrieval</li>
+<li>Produced executive-ready visualizations</li>
 </ul>
 </section>
 </div><div class="column" style="width:50%;">
-<section id="key-skills-gained" class="level4">
-<h4 class="anchored" data-anchor-id="key-skills-gained"><strong>Key Skills Gained</strong></h4>
+<section id="key-skills" class="level4">
+<h4 class="anchored" data-anchor-id="key-skills"><strong>Key Skills</strong></h4>
 <ul>
-<li>Dashboard development<br>
-</li>
-<li>Campaign analytics<br>
-</li>
-<li>Data wrangling in R<br>
-</li>
-<li>Tableau or R Shiny visualization<br>
-</li>
-<li>Performance measurement</li>
+<li>R (lme4, broom.mixed, ggplot2)</li>
+<li>Logistic mixed-effects models</li>
+<li>RAG architecture evaluation</li>
+<li>Gold standard accuracy scoring</li>
+<li>Prompt condition comparison</li>
 </ul>
 </section>
 </div>
 </div>
+<section id="model-used" class="level4">
+<h4 class="anchored" data-anchor-id="model-used"><strong>Model Used</strong></h4>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>m1 <span class="ot">&lt;-</span> <span class="fu">glmer</span>(accuracy <span class="sc">~</span> retrieval_condition <span class="sc">+</span> llm <span class="sc">+</span> (<span class="dv">1</span> <span class="sc">|</span> conversation_id),</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>            <span class="at">data =</span> df, <span class="at">family =</span> binomial)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="presentation" class="level2">
+<h2 class="anchored" data-anchor-id="presentation">Presentation</h2>
+<iframe src="../data/revealJSportfolio.html" width="100%" height="500px" style="border:none; border-radius: 12px;">
+</iframe>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

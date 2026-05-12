@@ -1,89 +1,55 @@
-/*-------------------------------------------------
-  Generic SCSS Starter
-  Replace the sample values with your own brand
---------------------------------------------------*/
-
 /*-- scss:defaults --*/
-
-// ── Brand Palette ────────────────────────────────
-$color-primary:   #123456;  // ← Replace with brand primary
-$color-secondary: #ABCDEF;  // ← Replace with brand secondary
-
-// Optional accent & neutral tones
-$accent-1:  #FF7F00;  // e.g., highlight / link
-$accent-2:  #A6CE6E;  // e.g., success
-$neutral-0: #FFFFFF;  // light / backgrounds
-$neutral-1: #F5F5F5;  // eggshell / subtle sections
-$neutral-9: #121212;  // near-black text
-
-// ── Typography ──────────────────────────────────
-$font-primary:    Arial, sans-serif;
-$font-secondary:  Georgia, serif;
-$font-body:       $font-primary;
-
-// ── Derived / utility variables ─────────────────
-$color-secondary-dark: darken($color-secondary, 10%);
+$primary: #6C7EE1;
+$link-color: #C688EB;
+$navbar-bg: #6C7EE1;
+$navbar-fg: #ffffff;
 
 /*-- scss:rules --*/
 
-/* Global body styles */
 body {
-  font-family: $font-body;
-  color: $neutral-9;
-  background-color: $neutral-1;
-  margin: 0;
-  padding: 0;
+  background: linear-gradient(135deg, #f8f7ff 0%, #fdf4fb 100%);
 }
 
-/* Headings */
-h1, h2, h3, h4, h5, h6 {
-  font-family: $font-primary;
-  font-weight: bold;
-  margin-top: 0;
-}
-
-h1 { color: $color-primary;   }
-h2 { color: $color-secondary-dark; }
-h3 { color: $accent-1;        }
-
-/* Paragraphs */
-p {
-  font-size: 1em;
-  line-height: 1.5;
-  color: $neutral-9;
-}
-
-/* Links */
-a {
-  color: $accent-1;
-  text-decoration: none;
-
-  &:hover {
-    text-decoration: underline;
-  }
-}
-
-/* Code blocks */
-pre code {
-  background: $neutral-9;
-  color: $color-secondary;
-  font-size: 1em;
-  padding: 0.9em 1.1em;
-  border-radius: 5px;
-  border: 2px solid $accent-2;
-  overflow-x: auto;
-}
-
-/* Highlight utility */
 .highlight {
-  background-color: $accent-1;
-  color: $neutral-0;
-  padding: 0.2em 0.4em;
-  border-radius: 0.2em;
+  background: linear-gradient(120deg, #FFC4A4 0%, #FBA2D0 100%);
+  padding: 2px 8px;
+  border-radius: 4px;
 }
 
-/* Example animation (optional) */
-@keyframes progressColor {
-  0%   { background-color: $color-primary;   }
-  100% { background-color: $color-secondary; }
+.hero-section {
+  background: linear-gradient(135deg, #6C7EE1 0%, #92B9E3 50%, #C688EB 100%);
+  border-radius: 20px;
+  padding: 3rem;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.hero-section a {
+  color: #FFC4A4;
+}
+
+.tag-pill {
+  display: inline-block;
+  background: linear-gradient(120deg, #92B9E3, #C688EB);
+  color: white;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin: 3px;
+}
+
+.connect-box {
+  background: linear-gradient(135deg, #FFC4A4 0%, #FBA2D0 100%);
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  margin-top: 1.5rem;
+}
+
+.connect-box a {
+  color: #6C7EE1;
+  font-weight: 600;
+}
+
+h2 {
+  color: #6C7EE1;
 }

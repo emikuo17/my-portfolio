@@ -1,0 +1,38 @@
+---
+title: "Limited-Time Offers & Impulse Buying in Food Apps"
+image: "https://placehold.co/600x400?text=LTO+Survey+Research"
+categories: [Survey Research, MANOVA, MANCOVA, Experimental Design, R]
+index: 4
+---
+
+#### **Overview**
+Investigated how limited-time offers (time limit + discount depth) affect impulse buying 
+intention in food mobile apps using a 2×2 factorial between-subjects design (n=100). 
+Conducted ANOVA, MANOVA, and MANCOVA in R, plus mediation analysis.
+
+**Key Finding:** Time limits significantly increased impulse buying (F = 17.47, p < .001). 
+Discount size had no effect. Time pressure did not mediate — the time limit had a direct 
+effect on impulse buying.
+
+::: {.columns}
+::: {.column width="50%"}
+#### **Learning Outcomes**
+- Designed a 2×2 factorial experiment via Qualtrics
+- Cleaned survey data and built composite scores in R
+- Ran MANOVA/MANCOVA with self-control as covariate
+- Conducted mediation analysis
+:::
+::: {.column width="50%"}
+#### **Key Skills**
+- Experimental research design
+- Survey data cleaning in R
+- MANOVA / MANCOVA
+- Mediation analysis
+:::
+:::
+
+## Full Report
+
+<iframe src="../data/ibm6500-final-project.pdf" width="100%" height="600px" style="border:none; border-radius: 12px;"></iframe>
+
+[📄 Open Full Report](../data/ibm6500-final-project.pdf){target="_blank"}

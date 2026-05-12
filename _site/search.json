@@ -1,17 +1,24 @@
 [
   {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "Selected projects across SEO, paid media, social media, and brand strategy.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSEO Audit — Trauma Resource Institute\n\n\n\nSEO\n\nSEMrush\n\nScreaming Frog\n\nGA4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPaid Media Campaign Management — Trauma Resource Institute\n\n\n\nGoogle Ads\n\nMeta Ads\n\nHubSpot\n\nGA4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExecutive Interview — Boiling Point Restaurant Brand\n\n\n\nBrand Strategy\n\nSocial Media\n\nQualitative Research\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "listings-dm/02-paid-media.html#full-presentation",
+    "href": "listings-dm/02-paid-media.html#full-presentation",
+    "title": "Paid Media Campaign Management — Trauma Resource Institute",
+    "section": "Full Presentation",
+    "text": "Full Presentation\n\n\n📄 Open Full Presentation"
+  },
+  {
     "objectID": "marketing-analytics.html",
     "href": "marketing-analytics.html",
     "title": "Marketing Analytics",
     "section": "",
-    "text": "Below are selected projects that highlight my experience applying marketing analytics to real-world challenges. These projects reflect my ability to combine statistical tools, campaign data, and strategic thinking to inform decisions and drive results.\nWhether developing dashboards, analyzing campaign performance, or uncovering insights through SEO and web analytics, each project is rooted in turning complex marketing data into clear, actionable strategies."
-  },
-  {
-    "objectID": "marketing-analytics.html#what-youll-find",
-    "href": "marketing-analytics.html#what-youll-find",
-    "title": "Marketing Analytics",
-    "section": "What You’ll Find",
-    "text": "What You’ll Find\n\nCampaign Performance Analysis: Evaluating the effectiveness of digital marketing efforts using data.\nData Visualization: Turning raw datasets into intuitive dashboards and reports.\nMarketing Mix & Attribution: Exploring how different channels contribute to success.\nCustomer & Market Insights: Using analytics to better understand user behavior and optimize experiences."
+    "text": "Selected projects applying analytics, modeling, and data science to real marketing challenges.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRAG Chatbot Accuracy Evaluation — ODI Grips\n\n\n\nRAG\n\nLLM Evaluation\n\nMixed-Effects Models\n\nR\n\nCapstone\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLimited-Time Offers & Impulse Buying in Food Apps\n\n\n\nSurvey Research\n\nMANOVA\n\nMANCOVA\n\nExperimental Design\n\nR\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting YouTube Likes from Spotify Audio Features\n\n\n\nPredictive Modeling\n\nRandom Forest\n\ntidymodels\n\nR\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "contact-us/thank-you.html",
@@ -56,67 +63,53 @@
     "text": "[Project Title 4: Client Consulting & Campaign Optimization]\nI collaborated with a client to assess and optimize their existing marketing efforts. Through audits, persona development, and campaign refinement, I helped improve ROI and audience engagement.\nSkills Demonstrated:\n\nClient Consulting: Provided clear insights and strategic guidance.\nPersona Development: Built target personas to guide messaging.\nCampaign Optimization: Identified and addressed areas of underperformance.\nData-Driven Adjustments: Leveraged analytics to refine tactics."
   },
   {
-    "objectID": "listings/01-campaign-insights-dashboard.html",
-    "href": "listings/01-campaign-insights-dashboard.html",
-    "title": "Campaign Insights Dashboard",
-    "section": "",
-    "text": "Overview\nThis project involved building a dashboard to track and visualize marketing campaign performance. Metrics like click-through rate, conversion rate, and ROI were tracked across channels using R and Tableau.\n\n\n\n\nLearning Outcomes\n\nVisualize and monitor key marketing metrics.\n\nAnalyze performance trends across multiple campaigns.\n\nIdentify high- and low-performing segments.\n\nCommunicate insights through interactive visuals.\n\nDevelop data-informed recommendations.\n\n\n\n\nKey Skills Gained\n\nDashboard development\n\nCampaign analytics\n\nData wrangling in R\n\nTableau or R Shiny visualization\n\nPerformance measurement"
-  },
-  {
-    "objectID": "listings/04-funnel-attribution-model.html",
-    "href": "listings/04-funnel-attribution-model.html",
-    "title": "Marketing Funnel Attribution Model",
-    "section": "",
-    "text": "Overview\nThis project developed a marketing attribution model to assign credit to touchpoints throughout the conversion journey. The insights supported channel optimization and budget reallocation.\n\n\n\n\nLearning Outcomes\n\nTrack multi-touch customer journeys.\n\nModel attribution using first-touch, last-touch, and linear approaches.\n\nVisualize funnel performance.\n\nQuantify channel impact on conversion.\n\nGuide future campaign investment decisions.\n\n\n\n\nKey Skills Gained\n\nAttribution modeling\n\nFunnel analysis\n\nData visualization\n\nCampaign performance analysis\n\nR or Python analytics pipelines"
-  },
-  {
-    "objectID": "listings/02-seo-benchmarking-analysis.html",
-    "href": "listings/02-seo-benchmarking-analysis.html",
-    "title": "SEO Benchmarking Analysis",
-    "section": "",
-    "text": "Overview\nThis project compared SEO performance across competitors, highlighting keyword gaps, backlink profiles, and content effectiveness. Insights were used to guide an improved content and SEO strategy.\n\n\n\n\nLearning Outcomes\n\nIdentify keyword opportunities through competitive research.\n\nTrack and compare domain authority and page rankings.\n\nRecommend on-page SEO improvements.\n\nDesign a data-driven SEO content strategy.\n\nVisualize competitor positioning.\n\n\n\n\nKey Skills Gained\n\nKeyword research\n\nWeb scraping & data cleaning\n\nSEO analysis tools\n\nData storytelling\n\nStrategy development"
+    "objectID": "listings/01-RAG Chatbot Accuracy Evaluation — ODI Grips.html#presentation",
+    "href": "listings/01-RAG Chatbot Accuracy Evaluation — ODI Grips.html#presentation",
+    "title": "RAG Chatbot Accuracy Evaluation — ODI Grips",
+    "section": "Presentation",
+    "text": "Presentation"
   },
   {
     "objectID": "resume.html",
     "href": "resume.html",
     "title": "Résumé",
     "section": "",
-    "text": "Warning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\n\n\nYou can view a PDF version of my résumé here.\n\nProfessional Summary\nResults-oriented marketing and analytics professional with a strong foundation in data analysis, digital strategy, and performance reporting. Skilled in leveraging analytics tools and programming languages to uncover insights and support decision-making across cross-functional teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, JavaScript, Quarto, CMS Platforms, Analytics Tools\n\n\n\nEducation\n\n\n\n\n\n\n\n\n\nDegree\nYear\nCollege / Department\nInstitution\n\n\n\n\n[Your Degree]\n[Start – Graduation Year]\n[Your College or Department]\n[Your University]\n\n\n[Previous Degree or Certification]\n[Start – End Year]\n[Your College or Department]\n[Your University]\n\n\n\n\n\nWork Experience\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Responsibility or accomplishment #3]\n\n[Technical tools, collaboration, or outcomes]\n\n[Any metrics, impacts, or stakeholder involvement]\n\n\n\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Team leadership, training, or development]\n\n[Projects involving marketing, data, or web technologies]\n\n[Toolset used or strategies implemented]"
+    "text": "You can download a PDF version of my résumé here.\n\nKai-Hsin (Emily) Kuo\nTustin, CA | (562) 306-8122 | emikuo17@gmail.com | LinkedIn\n\n\n\nEducation\n\n\n\n\n\n\n\n\nDegree\nYear\nInstitution\n\n\n\n\nMS in Digital Marketing, GPA 3.92/4.00\n2024 – 2026 (Expected)\nCal Poly Pomona\n\n\nBA in Business Administration, Decision Science\n2017 – 2022\nCal State Fullerton\n\n\n\n\n\n\nWork Experience\n\nSocial Media & Operations — ShipWithBTR | Remote\nDecember 2024 – Present\n\nManage Instagram content and customer inquiries for @shipwithbtr\nHandle customer communications via WeChat and Instagram to coordinate shipments\nIndependently developed internal web apps to automate invoicing, shipment tracking, and operations workflows\nReducing manual overhead and enabling the business to scale without adding headcount\n\n\n\nSEO Project Contributor — Trauma Resource Institute (via Parker Dewey) | Remote\nJanuary 2025 – May 2025\n\nConducted comprehensive SEO audit using SEMrush and Screaming Frog; identified 659 pages with critical issues (health score 69% vs. 92% benchmark).\nRewrote 75 duplicate title tags, added 238 missing meta descriptions, shortened 167 long titles, and optimized H1 headings.\nRecommended keyword strategy expansion; integrated FAQs, H2s, and blog content with GA4 tracking to enhance organic reach.\nProposed on-page content updates, canonical tags, sticky navigation, optimized CTAs, and image compression/alt text.\n\n\n\nDigital Marketing Project Contributor — Trauma Resource Institute (via Parker Dewey) | Remote\nSeptember 2024 – December 2024\n\nDeveloped digital marketing strategies and managed campaigns in Google Ads and Meta Ads Manager.\nAnalyzed campaign performance in GA4 and HubSpot dashboards; provided actionable recommendations to improve ROI.\nOptimized content and social posts using Canva and HubSpot aligned with TRI’s brand positioning.\n\n\n\nLogistics Operations Specialist — Global Cargo Connection | Santa Fe Springs, CA\nMarch 2023 – December 2023\n\nStreamlined import shipment lifecycle across all phases with high efficiency.\nManaged ISF filings and collaborated with customs brokers to ensure seamless customs clearance.\nDelivered quotations, managed billing, coordinated freight pickups, and performed data entry for optimal service delivery.\n\n\n\nMarketing & Social Media Coordinator — Zhou Gu | Kaohsiung, Taiwan\nNovember 2020 – January 2022\n\nManaged social media campaigns and influencer events with 60+ KOLs, boosting brand recognition and engagement.\n\n\n\n\n\nTechnical Skills & Certifications\nTools: SEO/SEM, Google Analytics 4, SEMrush, Screaming Frog, Google Ads, Meta Ads Manager, HubSpot, Canva, Adobe Photoshop, R, Microsoft Office Suite\nCertifications: Google Analytics Certified; HubSpot (Digital Advertising, Inbound Marketing, Optimization, Email Marketing)\nLanguages: English (fluent), Mandarin (fluent)\nLeadership: Vice President, Taiwanese Student Association (CSUF)"
   },
   {
-    "objectID": "listings/03-customer-segmentation-clustering.html",
-    "href": "listings/03-customer-segmentation-clustering.html",
-    "title": "Customer Segmentation Using Clustering",
-    "section": "",
-    "text": "Overview\nIn this analysis, customer data was segmented using clustering algorithms to identify meaningful groups. These segments informed targeting strategies and personalization efforts.\n\n\n\n\nLearning Outcomes\n\nClean and prepare customer-level data.\n\nApply clustering techniques to group similar customers.\n\nInterpret clusters to define marketing personas.\n\nRecommend tailored messaging strategies.\n\nSupport targeted campaign development.\n\n\n\n\nKey Skills Gained\n\nK-means clustering\n\nData preprocessing\n\nCustomer profiling\n\nMarket segmentation strategy\n\nR or Python for machine learning"
+    "objectID": "listings/02-Limited-Time Offers & Impulse Buying in Food Apps.html#full-report",
+    "href": "listings/02-Limited-Time Offers & Impulse Buying in Food Apps.html#full-report",
+    "title": "Limited-Time Offers & Impulse Buying in Food Apps",
+    "section": "Full Report",
+    "text": "Full Report\n\n\n📄 Open Full Report"
   },
   {
-    "objectID": "listings/05-social-media-engagement.html",
-    "href": "listings/05-social-media-engagement.html",
-    "title": "Social Media Engagement Analysis",
+    "objectID": "listings/03-Predicting YouTube Likes from Spotify Audio Feature.html",
+    "href": "listings/03-Predicting YouTube Likes from Spotify Audio Feature.html",
+    "title": "Predicting YouTube Likes from Spotify Audio Features",
     "section": "",
-    "text": "Overview\nThis analysis examined engagement metrics across multiple social media platforms to identify content trends, audience preferences, and posting strategies that drive performance.\n\n\n\n\nLearning Outcomes\n\nAggregate and clean social media data.\n\nIdentify high-performing content formats.\n\nUnderstand audience behavior and peak times.\n\nSupport social strategy with data-backed recommendations.\n\nVisualize results in an executive summary.\n\n\n\n\nKey Skills Gained\n\nSocial analytics\n\nPlatform metric APIs\n\nContent performance tracking\n\nAudience insights\n\nStrategic planning"
+    "text": "Overview\nUsed the Spotify-YouTube dataset to predict YouTube Likes from audio features (Loudness, Danceability) and metadata (Licensed). Compared linear regression, decision tree, and random forest using tidymodels with an 80/20 train/test split.\nKey Finding: Random forest performed best (R² = 0.172, RMSE = 1,582,966). Loudness ranked as the top predictor by permutation importance.\n\n\n\n\nLearning Outcomes\n\nBuilt and compared 3 ML models in tidymodels\nEvaluated with RMSE, MAE, R²\nInterpreted feature importance from random forest\n\n\n\n\nKey Skills\n\nR (tidymodels, vip, rpart.plot)\nLinear regression, decision tree, random forest\nFeature importance analysis\n\n\n\n\n\nModel Used\n# Random Forest — Best Performing Model\nModelSpecRF = rand_forest(trees = 500, mtry = 3, min_n = 5) |&gt;\n  set_engine(\"ranger\", importance = \"permutation\") |&gt;\n  set_mode(\"regression\")\n\nWorkflowRF = workflow() |&gt;\n  add_recipe(RecipeLikes) |&gt;\n  add_model(ModelSpecRF) |&gt;\n  fit(data = DataTrain)\n📄 View Full R Code"
   },
   {
-    "objectID": "resume/Resume.html",
-    "href": "resume/Resume.html",
-    "title": "Professional Summary",
-    "section": "",
-    "text": "Professional Summary\nMotivated and detail-oriented marketing and analytics professional with a strong background in data interpretation, campaign strategy, and digital tools. Skilled in turning insights into action and communicating value across business teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, Quarto, CMS, Google Analytics, etc.\n\n\n\nEducation\n\n\n# A tibble: 2 × 5\n  what                     when                            with      where why  \n  &lt;chr&gt;                    &lt;chr&gt;                           &lt;chr&gt;     &lt;chr&gt; &lt;lis&gt;\n1 Master of [Your Field]   20XX – Expected Graduation 20XX [Your Sc… [You… &lt;chr&gt;\n2 Bachelor of [Your Field] 20XX – 20XX                     [Your Sc… [You… &lt;chr&gt;\n\n\n\n\nWork Experience\n\n\n# A tibble: 2 × 5\n  what      when                    with                         where why   \n  &lt;chr&gt;     &lt;chr&gt;                   &lt;chr&gt;                        &lt;chr&gt; &lt;list&gt;\n1 Job Title Month YYYY – Month YYYY Company or Organization Name &lt;NA&gt;  &lt;list&gt;\n2 Job Title Month YYYY – Month YYYY Another Company or Team      &lt;NA&gt;  &lt;list&gt;"
+    "objectID": "index.html#hi-im-emily-kuo",
+    "href": "index.html#hi-im-emily-kuo",
+    "title": "Emily Kuo",
+    "section": "Hi, I’m Emily Kuo 👋",
+    "text": "Hi, I’m Emily Kuo 👋\nMS in Digital Marketing @ Cal Poly Pomona  ·  Tustin, CA\nI turn marketing data into decisions — from AI-powered chatbots to paid media campaigns and SEO audits.\nDigital Marketing Marketing Analytics R & Quarto"
   },
   {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
-    "title": "Hi, I’m [Your Name Here]",
+    "title": "Emily Kuo",
     "section": "About Me",
-    "text": "About Me\nI hold a [Your Degree or Current Program] from [Your Institution]."
+    "text": "About Me\n\n🎓 MS in Digital Marketing, Cal Poly Pomona (GPA 3.92) · BA in Business Administration, Cal State Fullerton\n🌏 Originally from Kaohsiung, Taiwan — moved to the U.S. in 2017, bilingual in English & Mandarin\n📊 Work at the intersection of marketing strategy and analytics — RAG chatbots, predictive modeling, SEO, paid media\n🚀 Co-support ShipWithBTR, a US-to-Taiwan logistics business, building internal web apps to automate operations\n⛷️ Outside of work: snowboarding, restaurant hopping, and traveling"
   },
   {
     "objectID": "index.html#lets-connect",
     "href": "index.html#lets-connect",
-    "title": "Hi, I’m [Your Name Here]",
+    "title": "Emily Kuo",
     "section": "Let’s Connect",
-    "text": "Let’s Connect\nYou can email me or connect on LinkedIn.\n\nWelcome to my portfolio."
+    "text": "Let’s Connect\n\n📧 emikuo17@gmail.com  |  💼 LinkedIn  |  📸 Instagram"
   },
   {
     "objectID": "contact-us/contact-us.html",
@@ -124,5 +117,19 @@
     "title": "Contact Us",
     "section": "",
     "text": "Template"
+  },
+  {
+    "objectID": "listings-dm/01-seo-audit.html#full-presentation",
+    "href": "listings-dm/01-seo-audit.html#full-presentation",
+    "title": "SEO Audit — Trauma Resource Institute",
+    "section": "Full Presentation",
+    "text": "Full Presentation\n\n\n📄 Open Full Presentation"
+  },
+  {
+    "objectID": "listings-dm/03-boiling-point.html#full-presentation",
+    "href": "listings-dm/03-boiling-point.html#full-presentation",
+    "title": "Executive Interview — Boiling Point Restaurant Brand",
+    "section": "Full Presentation",
+    "text": "Full Presentation\n\n\n📄 Open Full Presentation"
   }
 ]

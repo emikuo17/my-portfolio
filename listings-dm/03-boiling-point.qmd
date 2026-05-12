@@ -1,0 +1,31 @@
+---
+title: "Executive Interview — Boiling Point Restaurant Brand"
+image: "../images/boilingpointpic.png"
+categories: [Brand Strategy, Social Media, Qualitative Research]
+index: 2
+---
+
+#### **Overview**
+Conducted an executive interview with a Creative Strategist at Boiling Point as 
+part of a brand strategy research project. Analyzed how Boiling Point uses social 
+media to maintain brand identity and drive community engagement.
+
+::: {.columns}
+::: {.column width="50%"}
+#### **Key Contributions**
+- Designed structured interview questions across strategic topic areas
+- Led the Crisis Response Strategy section of the group presentation
+- Analyzed brand positioning, social media strategy, and customer engagement tactics
+:::
+::: {.column width="50%"}
+#### **Tools Used**
+- PowerPoint
+- Qualitative research methods
+:::
+:::
+
+## Full Presentation
+
+<iframe src="../data/boiling-point-presentation.pdf" width="100%" height="600px" style="border:none; border-radius: 12px;"></iframe>
+
+[📄 Open Full Presentation](../data/boiling-point-presentation.pdf){target="_blank"}

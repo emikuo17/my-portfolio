@@ -1,0 +1,45 @@
+---
+title: "RAG Chatbot Accuracy Evaluation — ODI Grips"
+image: "https://placehold.co/600x400?text=ODI+Grips+RAG+Eval"
+categories: [RAG, LLM Evaluation, Mixed-Effects Models, R, Capstone]
+index: 5
+---
+
+#### **Overview**
+Capstone project (CEP) building and evaluating an AI-powered product recommendation 
+chatbot for ODI Grips using a RAG architecture. Compared three retrieval conditions 
+(Baseline, Structured RAG, Tag-Enhanced RAG) across two LLMs (GPT-4.1 vs Gemini 2.5 
+Flash) using logistic mixed-effects models in R.
+
+**Key Finding:** Structured RAG drove a 50-point accuracy jump — from 8% (baseline) 
+to 58%. Adding product tags brought it to 62%. LLM choice had no significant effect 
+(p = 0.589); retrieval strategy was what mattered.
+
+::: {.columns}
+::: {.column width="50%"}
+#### **Learning Outcomes**
+- Designed a RAG evaluation pipeline end-to-end
+- Scored chatbot accuracy against a gold standard
+- Ran logistic mixed-effects models (glmer) in R
+- Interpreted interaction effects across LLM × retrieval
+- Produced executive-ready visualizations
+:::
+::: {.column width="50%"}
+#### **Key Skills**
+- R (lme4, broom.mixed, ggplot2)
+- Logistic mixed-effects models
+- RAG architecture evaluation
+- Gold standard accuracy scoring
+- Prompt condition comparison
+:::
+:::
+
+#### **Model Used**
+```r
+m1 <- glmer(accuracy ~ retrieval_condition + llm + (1 | conversation_id),
+            data = df, family = binomial)
+```
+
+## Presentation
+
+<iframe src="../data/revealJSportfolio.html" width="100%" height="500px" style="border:none; border-radius: 12px;"></iframe>
